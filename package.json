@@ -1,0 +1,11 @@
+{
+  "name": "robot-remote-control-platform",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/server",
+    "apps/robot-sim"
+  ]
+}
+

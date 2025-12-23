@@ -1,0 +1,11 @@
+version: "3.9"
+
+# Placeholder compose file for future services.
+services:
+  # web:
+  #   build: ../apps/web
+  # server:
+  #   build: ../apps/server
+  # robot-sim:
+  #   build: ../apps/robot-sim
+

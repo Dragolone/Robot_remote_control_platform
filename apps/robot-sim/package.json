@@ -1,0 +1,12 @@
+{
+  "name": "robot-sim",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
+
