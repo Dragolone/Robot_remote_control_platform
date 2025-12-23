@@ -1,0 +1,19 @@
+# deps
+node_modules/
+apps/**/node_modules/
+
+# next
+apps/web/.next/
+apps/web/out/
+
+# logs & data
+*.log
+data/
+*.db
+
+# env
+.env
+.env.local
+
+# mac
+.DS_Store
